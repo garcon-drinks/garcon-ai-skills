@@ -17,7 +17,9 @@ Replace `.claude/skills` with `~/.claude/skills` for a user-level installation.
 Install the same directory in the Codex skill location.
 
 ```sh
-cp -R skills/<skill-slug> ~/.codex/skills/<skill-slug>
+cp -R skills/<skill-slug> ~/.agents/skills/<skill-slug>
 ```
 
-The package `SKILL.md` remains the shared procedure in both hosts.
+For repository scope, install the directory under `.agents/skills/<skill-slug>`.
+
+The package `SKILL.md` remains the shared procedure in both hosts. Its `adapters.json` records installation and explicit-invocation metadata without redefining any step.

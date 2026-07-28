@@ -1,0 +1,13 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "project_path": ".claude/skills/cocktail-cost-per-serve",
+    "user_path": "~/.claude/skills/cocktail-cost-per-serve",
+    "explicit_invocation": "Use the cocktail-cost-per-serve skill to audit this recipe from my supplied costs."
+  },
+  "codex": {
+    "project_path": ".agents/skills/cocktail-cost-per-serve",
+    "user_path": "~/.agents/skills/cocktail-cost-per-serve",
+    "explicit_invocation": "Use the cocktail-cost-per-serve skill to audit this recipe from my supplied costs."
+  }
+}

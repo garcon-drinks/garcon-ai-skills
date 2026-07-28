@@ -1,0 +1,44 @@
+{
+  "recipe_name": "Martinez",
+  "servings": 1,
+  "currency": "USD",
+  "assessment_date": "2026-07-28",
+  "ingredients": [
+    {
+      "name": "gin",
+      "recipe_amount": 2,
+      "recipe_unit": "oz",
+      "cost_basis": {
+        "basis_amount": 750,
+        "basis_unit": "ml",
+        "cost_low": 32,
+        "cost_high": 32,
+        "source": "receipt dated 2026-07-20"
+      }
+    },
+    {
+      "name": "sweet vermouth",
+      "recipe_amount": 1,
+      "recipe_unit": "oz",
+      "cost_basis": {
+        "basis_amount": 750,
+        "basis_unit": "ml",
+        "cost_low": 18,
+        "cost_high": 18,
+        "source": "receipt dated 2026-07-20"
+      }
+    },
+    {
+      "name": "orange bitters",
+      "recipe_amount": 2,
+      "recipe_unit": "dashes",
+      "cost_basis": {
+        "basis_amount": 1,
+        "basis_unit": "dashes",
+        "cost_low": 0.06,
+        "cost_high": 0.08,
+        "source": "user-measured dash cost, reviewed 2026-07-28"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "recipe_name": "Eight-serve punch",
+  "servings": 8,
+  "currency": "GBP",
+  "assessment_date": "2026-07-28",
+  "ingredients": [
+    {
+      "name": "house syrup",
+      "recipe_amount": 120,
+      "recipe_unit": "ml",
+      "cost_basis": {
+        "basis_amount": 500,
+        "basis_unit": "ml",
+        "cost_low": 3.2,
+        "cost_high": 3.8,
+        "source": "batch sheet dated 2026-07-27"
+      }
+    },
+    {
+      "name": "mint garnish",
+      "recipe_amount": 8,
+      "recipe_unit": "pieces",
+      "cost_basis": null
+    }
+  ]
+}

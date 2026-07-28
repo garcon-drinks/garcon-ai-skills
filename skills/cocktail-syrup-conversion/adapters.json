@@ -1,0 +1,13 @@
+{
+  "shared_core": "SKILL.md",
+  "hosts": {
+    "claude-code": {
+      "install_path": ".claude/skills/cocktail-syrup-conversion",
+      "invocation": "/cocktail-syrup-conversion"
+    },
+    "codex": {
+      "install_path": "$CODEX_HOME/skills/cocktail-syrup-conversion",
+      "invocation": "Use the cocktail-syrup-conversion skill."
+    }
+  }
+}

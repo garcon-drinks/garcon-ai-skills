@@ -1,0 +1,50 @@
+name: Skill defect
+description: Report an incorrect branch, output, stop, link, adapter, or script.
+title: "[Defect] "
+labels:
+  - bug
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill slug
+      placeholder: cocktail-recipe-scaling
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Reproduction input
+      description: Remove credentials, private sources, and guest data.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected branch or stop
+    validations:
+      required: true
+  - type: dropdown
+    id: host
+    attributes:
+      label: Host
+      options:
+        - Claude Code
+        - Codex
+        - Both
+        - Static package review
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed secrets, personal data, and private source material.
+          required: true

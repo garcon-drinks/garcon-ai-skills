@@ -1,13 +1,13 @@
 {
   "shared_core": "SKILL.md",
-  "hosts": {
-    "claude-code": {
-      "install_path": ".claude/skills/guest-drink-requirements",
-      "invocation": "/guest-drink-requirements"
-    },
-    "codex": {
-      "install_path": "$CODEX_HOME/skills/guest-drink-requirements",
-      "invocation": "Use the guest-drink-requirements skill."
-    }
+  "claude_code": {
+    "project_path": ".claude/skills/guest-drink-requirements",
+    "user_path": "~/.claude/skills/guest-drink-requirements",
+    "explicit_invocation": "Use the guest-drink-requirements skill to turn these guest constraints into a reviewable service requirements matrix."
+  },
+  "codex": {
+    "project_path": ".agents/skills/guest-drink-requirements",
+    "user_path": "~/.agents/skills/guest-drink-requirements",
+    "explicit_invocation": "Use the guest-drink-requirements skill to turn these guest constraints into a reviewable service requirements matrix."
   }
 }

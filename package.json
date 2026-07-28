@@ -1,0 +1,14 @@
+{
+  "name": "garcon-ai-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Research-grounded cocktail and home-bar skills for Claude Code and Codex.",
+  "license": "MIT",
+  "scripts": {
+    "catalog": "node scripts/render-catalog.mjs",
+    "catalog:check": "node scripts/render-catalog.mjs --check",
+    "validate": "node scripts/validate-repository.mjs",
+    "test:deterministic": "bash scripts/test-deterministic.sh",
+    "test": "npm run validate && npm run test:deterministic"
+  }
+}

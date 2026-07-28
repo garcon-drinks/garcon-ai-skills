@@ -1,0 +1,45 @@
+name: Skill request
+description: Propose a distinct recurring cocktail or home-bar job.
+title: "[Skill] "
+labels:
+  - enhancement
+body:
+  - type: input
+    id: job
+    attributes:
+      label: Repeated job
+      placeholder: Reconcile...
+    validations:
+      required: true
+  - type: textarea
+    id: user
+    attributes:
+      label: Target user and recurrence
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Current evidence
+      description: Link community examples, alternatives, and official sources.
+    validations:
+      required: true
+  - type: textarea
+    id: procedure
+    attributes:
+      label: Inputs, decisions, and checkable output
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Existing-skill overlap
+      description: Explain why this is not a branch of a released package.
+    validations:
+      required: true
+  - type: textarea
+    id: maintenance
+    attributes:
+      label: Maintenance owner and source model
+    validations:
+      required: true

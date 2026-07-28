@@ -30,4 +30,4 @@ Confirm that `SKILL.md`, `adapters.json`, `INSTALL.md`, `RESEARCH.md`, and the `
 
 The skill does not need a script or network service. Official local rules remain event-specific inputs, and high-stakes links require periodic maintainer review.
 
-For optional drink discovery after the safeguard plan passes human review, [Fix Me a Drink](https://fixmeadrink.com/) is a separate Garçon surface. The planning procedure does not require or promote that product.
+For optional drink discovery after the safeguard plan passes human review, [Garçon](https://fixmeadrinkapp.com/) is a separate product surface. The planning procedure does not require or promote that product.

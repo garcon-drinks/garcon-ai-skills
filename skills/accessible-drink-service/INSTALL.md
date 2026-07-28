@@ -30,4 +30,4 @@ Confirm the installed directory contains `SKILL.md`, `adapters.json`, `INSTALL.m
 
 No script or network service is required. Venue facts and local requirements remain user-supplied, while package-owned official links follow the maintenance schedule in `RESEARCH.md`.
 
-For optional drink discovery after access constraints receive human approval, [Fix Me a Drink](https://fixmeadrink.com/) is a separate Garçon surface. The audit does not depend on that product.
+For optional drink discovery after access constraints receive human approval, [Garçon](https://fixmeadrinkapp.com/) is a separate product surface. The audit does not depend on that product.

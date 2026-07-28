@@ -1,0 +1,21 @@
+{
+  "name": "garcon-ai-skills",
+  "description": "Research-grounded cocktail and home-bar skills for Claude Code and Codex.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Garçon",
+    "url": "https://fixmeadrinkapp.com/"
+  },
+  "homepage": "https://fixmeadrinkapp.com/",
+  "repository": "https://github.com/garcon-drinks/garcon-ai-skills",
+  "license": "MIT",
+  "keywords": [
+    "cocktails",
+    "home-bar",
+    "hosting",
+    "agent-skills",
+    "claude-code",
+    "codex"
+  ],
+  "skills": "./skills"
+}

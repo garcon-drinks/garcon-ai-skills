@@ -1,0 +1,19 @@
+{
+  "name": "garcon-ai-skills",
+  "owner": {
+    "name": "Garçon",
+    "url": "https://fixmeadrinkapp.com/"
+  },
+  "metadata": {
+    "description": "Cocktail, home-bar, hosting, and drink-education skills for AI agents.",
+    "version": "1.0.0",
+    "repository": "https://github.com/garcon-drinks/garcon-ai-skills"
+  },
+  "plugins": [
+    {
+      "name": "garcon-ai-skills",
+      "description": "Twenty-five research-grounded skills for cocktail planning, home-bar operations, preparation, hosting, service, and drink education.",
+      "source": "./"
+    }
+  ]
+}

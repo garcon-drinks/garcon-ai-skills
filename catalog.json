@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "home-bar",
+      "name": "Home bar",
+      "description": "Inventory, bottle, freshness, and equipment decisions."
+    },
+    {
+      "id": "planning-and-math",
+      "name": "Planning and math",
+      "description": "Scaling, costing, batching, quantities, and preparation schedules."
+    },
+    {
+      "id": "technique-and-prep",
+      "name": "Technique and prep",
+      "description": "Controlled execution, calibration, ingredient preparation, and physical trials."
+    },
+    {
+      "id": "hosting-and-service",
+      "name": "Hosting and service",
+      "description": "Guest requirements, service safeguards, access, and comparative tastings."
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "description": "Source-bounded drink learning with observable mastery."
+    }
+  ],
+  "skills": [
+    {
+      "slug": "home-bar-inventory-audit",
+      "category": "home-bar",
+      "score": 45,
+      "summary": "Reconcile recorded inventory with supplied bottle observations."
+    },
+    {
+      "slug": "home-bar-starter-planning",
+      "category": "home-bar",
+      "score": 45,
+      "summary": "Build a constrained starter lineup from approved drinks and capabilities."
+    },
+    {
+      "slug": "orange-liqueur-selection",
+      "category": "home-bar",
+      "score": 45,
+      "summary": "Compare orange liqueurs by recipe role and declared constraints."
+    },
+    {
+      "slug": "opened-vermouth-freshness",
+      "category": "home-bar",
+      "score": 42,
+      "summary": "Assess opened vermouth against exact producer guidance."
+    },
+    {
+      "slug": "cream-liqueur-expiry",
+      "category": "home-bar",
+      "score": 42,
+      "summary": "Assess cream liqueur expiry from product-specific evidence."
+    },
+    {
+      "slug": "cocktail-tool-kit-planning",
+      "category": "home-bar",
+      "score": 41,
+      "summary": "Choose the minimum tool capabilities for approved recipes."
+    },
+    {
+      "slug": "home-bar-restocking",
+      "category": "home-bar",
+      "score": 39,
+      "summary": "Calculate review-only replenishment quantities from reconciled inputs."
+    },
+    {
+      "slug": "cocktail-cost-per-serve",
+      "category": "planning-and-math",
+      "score": 44,
+      "summary": "Calculate auditable ingredient cost for one cocktail serve."
+    },
+    {
+      "slug": "party-drink-planner",
+      "category": "planning-and-math",
+      "score": 44,
+      "summary": "Estimate reviewed beverage quantities for a hosted event."
+    },
+    {
+      "slug": "cocktail-recipe-scaling",
+      "category": "planning-and-math",
+      "score": 43,
+      "summary": "Scale a supplied recipe to a target count or liquid yield."
+    },
+    {
+      "slug": "batch-cocktail-planning",
+      "category": "planning-and-math",
+      "score": 43,
+      "summary": "Plan a still spirit-forward batch from a measured reference serve."
+    },
+    {
+      "slug": "drink-service-pacing",
+      "category": "planning-and-math",
+      "score": 41,
+      "summary": "Build a capacity-aware drink-service run sheet."
+    },
+    {
+      "slug": "cocktail-party-prep",
+      "category": "planning-and-math",
+      "score": 38,
+      "summary": "Build a dependency-aware preparation timeline from service time."
+    },
+    {
+      "slug": "frozen-cocktail-formulation",
+      "category": "technique-and-prep",
+      "score": 42,
+      "summary": "Reconcile a frozen formula with equipment and controlled trials."
+    },
+    {
+      "slug": "oleo-saccharum-making",
+      "category": "technique-and-prep",
+      "score": 41,
+      "summary": "Make and troubleshoot citrus peel extraction by weight."
+    },
+    {
+      "slug": "cocktail-syrup-conversion",
+      "category": "technique-and-prep",
+      "score": 41,
+      "summary": "Convert pure-sucrose syrup strength while preserving sugar dose."
+    },
+    {
+      "slug": "cocktail-shake-calibration",
+      "category": "technique-and-prep",
+      "score": 40,
+      "summary": "Calibrate one shaken recipe through controlled comparison."
+    },
+    {
+      "slug": "cocktail-stir-calibration",
+      "category": "technique-and-prep",
+      "score": 39,
+      "summary": "Calibrate one stirred recipe through controlled comparison."
+    },
+    {
+      "slug": "cocktail-ice-selection",
+      "category": "technique-and-prep",
+      "score": 39,
+      "summary": "Choose mixing and serving ice from real constraints and trials."
+    },
+    {
+      "slug": "dehydrated-citrus-garnishes",
+      "category": "technique-and-prep",
+      "score": 38,
+      "summary": "Dehydrate, condition, and hand off sliced citrus batches."
+    },
+    {
+      "slug": "responsible-hosting-plan",
+      "category": "hosting-and-service",
+      "score": 41,
+      "summary": "Prepare a sourced responsible-hosting control plan."
+    },
+    {
+      "slug": "guest-drink-requirements",
+      "category": "hosting-and-service",
+      "score": 40,
+      "summary": "Normalize guest responses into constraints and planning unknowns."
+    },
+    {
+      "slug": "cocktail-tasting-planner",
+      "category": "hosting-and-service",
+      "score": 39,
+      "summary": "Plan a bounded comparative tasting with fair pours."
+    },
+    {
+      "slug": "accessible-drink-service",
+      "category": "hosting-and-service",
+      "score": 38,
+      "summary": "Audit a pre-event drink-service journey from supplied access facts."
+    },
+    {
+      "slug": "cocktail-family-teaching",
+      "category": "education",
+      "score": 43,
+      "summary": "Teach one source-defined family and verify unseen classification."
+    }
+  ]
+}

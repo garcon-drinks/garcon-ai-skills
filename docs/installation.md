@@ -1,25 +1,68 @@
 # Installation
 
-Choose a package under `skills/`, then copy its complete directory. References and scripts are part of the package.
+Install the complete library or select packages by slug.
 
-## Claude Code
+## Skills CLI
 
-Install a project-level skill with this command.
+The universal installer is the default route.
 
-```sh
+```bash
+npx skills@latest add garcon-drinks/garcon-ai-skills
+```
+
+Choose specific packages when a project needs a smaller context surface.
+
+```bash
+npx skills@latest add garcon-drinks/garcon-ai-skills \
+  --skill cocktail-recipe-scaling home-bar-inventory-audit
+```
+
+Pass the target host when an agent session would otherwise select the universal
+directory.
+
+```bash
+npx skills@latest add garcon-drinks/garcon-ai-skills \
+  --skill party-drink-planner \
+  --agent claude-code
+```
+
+## Claude Code plugin
+
+Add the repository as a marketplace, then install its bundle.
+
+```text
+/plugin marketplace add garcon-drinks/garcon-ai-skills
+/plugin install garcon-ai-skills@garcon-ai-skills
+```
+
+The plugin reads the same package directories as the universal installer.
+
+## Manual Claude Code install
+
+Copy a package into the project skill directory.
+
+```bash
+mkdir -p .claude/skills
 cp -R skills/<skill-slug> .claude/skills/<skill-slug>
 ```
 
-Replace `.claude/skills` with `~/.claude/skills` for a user-level installation.
+Use `~/.claude/skills/<skill-slug>` for a user-level install.
 
-## Codex
+## Manual Codex install
 
-Install the same directory in the Codex skill location.
+Copy the same package into the project agent directory.
 
-```sh
-cp -R skills/<skill-slug> ~/.agents/skills/<skill-slug>
+```bash
+mkdir -p .agents/skills
+cp -R skills/<skill-slug> .agents/skills/<skill-slug>
 ```
 
-For repository scope, install the directory under `.agents/skills/<skill-slug>`.
+Use `~/.agents/skills/<skill-slug>` for a user-level install.
 
-The package `SKILL.md` remains the shared procedure in both hosts. Its `adapters.json` records installation and explicit-invocation metadata without redefining any step.
+## Verification
+
+Keep the complete directory together. References, fixtures, and deterministic
+scripts form part of the package.
+
+Each `INSTALL.md` supplies an explicit invocation. Its `adapters.json` records
+host paths without changing the portable procedure in `SKILL.md`.

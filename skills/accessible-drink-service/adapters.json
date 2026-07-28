@@ -1,0 +1,11 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "path": ".claude/skills/accessible-drink-service",
+    "invocation": "/accessible-drink-service"
+  },
+  "codex": {
+    "path": ".agents/skills/accessible-drink-service",
+    "invocation": "$accessible-drink-service"
+  }
+}

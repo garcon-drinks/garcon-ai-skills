@@ -1,0 +1,13 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "project_path": ".claude/skills/oleo-saccharum-making",
+    "user_path": "~/.claude/skills/oleo-saccharum-making",
+    "explicit_invocation": "Use the oleo-saccharum-making skill to reconcile my weighed citrus peel and sugar extraction trial."
+  },
+  "codex": {
+    "project_path": ".agents/skills/oleo-saccharum-making",
+    "user_path": "~/.agents/skills/oleo-saccharum-making",
+    "explicit_invocation": "Use the oleo-saccharum-making skill to reconcile my weighed citrus peel and sugar extraction trial."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "path": ".claude/skills/responsible-hosting-plan",
+    "invocation": "/responsible-hosting-plan"
+  },
+  "codex": {
+    "path": ".agents/skills/responsible-hosting-plan",
+    "invocation": "$responsible-hosting-plan"
+  }
+}

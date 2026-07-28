@@ -1,0 +1,13 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "project_path": ".claude/skills/cocktail-shake-calibration",
+    "user_path": "~/.claude/skills/cocktail-shake-calibration",
+    "explicit_invocation": "Use the cocktail-shake-calibration skill to reconcile my performed shake trial and plan one controlled follow-up."
+  },
+  "codex": {
+    "project_path": ".agents/skills/cocktail-shake-calibration",
+    "user_path": "~/.agents/skills/cocktail-shake-calibration",
+    "explicit_invocation": "Use the cocktail-shake-calibration skill to reconcile my performed shake trial and plan one controlled follow-up."
+  }
+}

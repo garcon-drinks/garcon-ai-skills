@@ -1,0 +1,14 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "project_path": ".claude/skills/cocktail-tasting-planner",
+    "user_path": "~/.claude/skills/cocktail-tasting-planner",
+    "explicit_invocation": "Use the cocktail-tasting-planner skill to turn my approved lineup into a reconciled comparative tasting packet."
+  },
+  "codex": {
+    "project_path": ".agents/skills/cocktail-tasting-planner",
+    "user_path": "~/.agents/skills/cocktail-tasting-planner",
+    "explicit_invocation": "Use the cocktail-tasting-planner skill to turn my approved lineup into a reconciled comparative tasting packet."
+  }
+}
+

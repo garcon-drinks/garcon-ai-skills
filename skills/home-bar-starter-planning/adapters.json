@@ -1,0 +1,13 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "project_path": ".claude/skills/home-bar-starter-planning",
+    "user_path": "~/.claude/skills/home-bar-starter-planning",
+    "explicit_invocation": "Use the home-bar-starter-planning skill to build a staged first setup from my approved drinks, household inventory, dated candidates, budget, storage, dietary limits, and tool capabilities."
+  },
+  "codex": {
+    "project_path": ".agents/skills/home-bar-starter-planning",
+    "user_path": "~/.agents/skills/home-bar-starter-planning",
+    "explicit_invocation": "Use the home-bar-starter-planning skill to build a staged first setup from my approved drinks, household inventory, dated candidates, budget, storage, dietary limits, and tool capabilities."
+  }
+}

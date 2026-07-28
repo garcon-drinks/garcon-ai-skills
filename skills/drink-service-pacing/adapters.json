@@ -1,0 +1,11 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "path": ".claude/skills/drink-service-pacing",
+    "invocation": "/drink-service-pacing"
+  },
+  "codex": {
+    "path": ".agents/skills/drink-service-pacing",
+    "invocation": "$drink-service-pacing"
+  }
+}

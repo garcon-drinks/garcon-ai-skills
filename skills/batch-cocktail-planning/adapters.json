@@ -1,0 +1,14 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "project_path": ".claude/skills/batch-cocktail-planning",
+    "user_path": "~/.claude/skills/batch-cocktail-planning",
+    "explicit_invocation": "Use the batch-cocktail-planning skill to turn my measured reference serve into a pour-and-serve batch sheet."
+  },
+  "codex": {
+    "project_path": ".agents/skills/batch-cocktail-planning",
+    "user_path": "~/.agents/skills/batch-cocktail-planning",
+    "explicit_invocation": "Use the batch-cocktail-planning skill to turn my measured reference serve into a pour-and-serve batch sheet."
+  }
+}
+

@@ -1,0 +1,13 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "project_path": ".claude/skills/frozen-cocktail-formulation",
+    "user_path": "~/.claude/skills/frozen-cocktail-formulation",
+    "explicit_invocation": "Use the frozen-cocktail-formulation skill to reconcile my supplied formula and controlled texture trial."
+  },
+  "codex": {
+    "project_path": ".agents/skills/frozen-cocktail-formulation",
+    "user_path": "~/.agents/skills/frozen-cocktail-formulation",
+    "explicit_invocation": "Use the frozen-cocktail-formulation skill to reconcile my supplied formula and controlled texture trial."
+  }
+}

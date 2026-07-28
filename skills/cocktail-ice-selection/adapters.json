@@ -1,0 +1,13 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "project_path": ".claude/skills/cocktail-ice-selection",
+    "user_path": "~/.claude/skills/cocktail-ice-selection",
+    "explicit_invocation": "Use the cocktail-ice-selection skill to build a reviewed mixing and serving ice plan from my available ice."
+  },
+  "codex": {
+    "project_path": ".agents/skills/cocktail-ice-selection",
+    "user_path": "~/.agents/skills/cocktail-ice-selection",
+    "explicit_invocation": "Use the cocktail-ice-selection skill to build a reviewed mixing and serving ice plan from my available ice."
+  }
+}

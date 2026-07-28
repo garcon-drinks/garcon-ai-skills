@@ -1,0 +1,13 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "project_path": ".claude/skills/cocktail-family-teaching",
+    "user_path": "~/.claude/skills/cocktail-family-teaching",
+    "explicit_invocation": "Use the cocktail-family-teaching skill to teach one source-defined cocktail family and verify my classifications."
+  },
+  "codex": {
+    "project_path": ".agents/skills/cocktail-family-teaching",
+    "user_path": "~/.agents/skills/cocktail-family-teaching",
+    "explicit_invocation": "Use the cocktail-family-teaching skill to teach one source-defined cocktail family and verify my classifications."
+  }
+}

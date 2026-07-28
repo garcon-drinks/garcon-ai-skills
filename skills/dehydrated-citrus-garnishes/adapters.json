@@ -1,0 +1,13 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "project_path": ".claude/skills/dehydrated-citrus-garnishes",
+    "user_path": "~/.claude/skills/dehydrated-citrus-garnishes",
+    "explicit_invocation": "Use the dehydrated-citrus-garnishes skill to review my source-locked drying, conditioning, and storage handoff record."
+  },
+  "codex": {
+    "project_path": ".agents/skills/dehydrated-citrus-garnishes",
+    "user_path": "~/.agents/skills/dehydrated-citrus-garnishes",
+    "explicit_invocation": "Use the dehydrated-citrus-garnishes skill to review my source-locked drying, conditioning, and storage handoff record."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "path": ".claude/skills/cocktail-party-prep",
+    "invocation": "/cocktail-party-prep"
+  },
+  "codex": {
+    "path": ".agents/skills/cocktail-party-prep",
+    "invocation": "$cocktail-party-prep"
+  }
+}

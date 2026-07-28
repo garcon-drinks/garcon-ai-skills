@@ -1,0 +1,44 @@
+{
+  "review_date": "2026-07-28",
+  "currency": null,
+  "budget": null,
+  "storage_slots_available": null,
+  "items": [
+    {
+      "id": "gin",
+      "name": "House gin",
+      "unit": "ml",
+      "demand_basis": {
+        "type": "actual_history",
+        "rate_per_day": 40,
+        "source": "Two remembered pours",
+        "as_of": "2026-07-28",
+        "confidence_label": "unreviewed",
+        "approved_by_user": false
+      },
+      "review_period_days": 14,
+      "lead_time_days": null,
+      "target_buffer_units": null,
+      "target_buffer_source": "",
+      "target_buffer_approved": false,
+      "usable_on_hand_units": null,
+      "on_hand_reconciled_as_of": "",
+      "confirmed_inbound_units": 0,
+      "inbound_source": "No inbound fact supplied",
+      "inbound_confirmed": false,
+      "package_size_units": 700,
+      "package_size_source": "User named a 700 ml package",
+      "minimum_packages": 0,
+      "minimum_packages_source": "User stated no minimum",
+      "order_multiple_packages": 1,
+      "order_multiple_source": "User stated individual packages",
+      "maximum_packages": null,
+      "maximum_packages_source": null,
+      "availability": "unknown",
+      "availability_source": "No current stock check",
+      "price_per_package": null,
+      "price_source": null,
+      "storage_slots_per_package": null
+    }
+  ]
+}

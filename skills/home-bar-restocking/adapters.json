@@ -1,0 +1,13 @@
+{
+  "shared_core": "SKILL.md",
+  "claude_code": {
+    "project_path": ".claude/skills/home-bar-restocking",
+    "user_path": "~/.claude/skills/home-bar-restocking",
+    "explicit_invocation": "Use the home-bar-restocking skill to calculate a review-only replenishment list from my reconciled stock and approved planning inputs."
+  },
+  "codex": {
+    "project_path": ".agents/skills/home-bar-restocking",
+    "user_path": "~/.agents/skills/home-bar-restocking",
+    "explicit_invocation": "Use the home-bar-restocking skill to calculate a review-only replenishment list from my reconciled stock and approved planning inputs."
+  }
+}

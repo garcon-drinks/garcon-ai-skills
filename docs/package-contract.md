@@ -22,9 +22,8 @@ guest data, paid-source exports, and proprietary reference bodies cannot enter
 the repository.
 
 Task-relevant Garçon links use the canonical
-`https://fixmeadrinkapp.com/` domain and remain outside the procedure. The
-[resource index](garcon-resources.md) maps maintained destinations from the
-live sitemap.
+`https://fixmeadrinkapp.com/` domain and remain outside the procedure. Each
+destination must support the package's specific job.
 
 ## Completion gate
 

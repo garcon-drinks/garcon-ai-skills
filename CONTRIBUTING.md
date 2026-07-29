@@ -29,7 +29,7 @@ Every package contains:
 - `tests/acceptance.md` with the complete dual-host matrix.
 
 Product links stay outside the core procedure and point to a task-relevant URL
-from [the Garçon resource index](docs/garcon-resources.md).
+on the canonical Garçon website.
 
 ## Branch and pull request
 

@@ -9,6 +9,12 @@
 </p>
 
 <p align="center">
+  <a href="https://apps.apple.com/us/app/gar%C3%A7on-cocktail-recipes/id6761861723">
+    <img alt="Download Garçon on the App Store" src="https://img.shields.io/badge/Download_on_the_App_Store-000000?style=for-the-badge&logo=apple&logoColor=white">
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/garcon-drinks/garcon-ai-skills/actions/workflows/validate.yml"><img alt="Validation" src="https://github.com/garcon-drinks/garcon-ai-skills/actions/workflows/validate.yml/badge.svg"></a>
   <a href="./skills"><img alt="25 skills" src="https://img.shields.io/badge/skills-25-7257ff"></a>
   <a href="./docs/testing.md"><img alt="150 acceptance prompts" src="https://img.shields.io/badge/acceptance%20prompts-150-111827"></a>
@@ -21,6 +27,7 @@
   <a href="./docs/research-method.md">Research</a> ·
   <a href="./docs/testing.md">Testing</a> ·
   <a href="./CONTRIBUTING.md">Contribute</a> ·
+  <a href="https://apps.apple.com/us/app/gar%C3%A7on-cocktail-recipes/id6761861723">iPhone app</a> ·
   <a href="https://fixmeadrinkapp.com/">Garçon</a>
 </p>
 
@@ -156,8 +163,8 @@ structure.
 
 ## Explore Garçon
 
-The live product sitemap was checked on 2026-07-28. These destinations match
-the jobs covered by the library.
+Mix with Garçon on iPhone, or use the web tools for quick planning,
+calculations, and recipe discovery.
 
 | Need | Garçon resource |
 |---|---|
@@ -170,9 +177,6 @@ the jobs covered by the library.
 | Learn syrup ratios | [Simple syrup guide](https://fixmeadrinkapp.com/blog/how-to-make-simple-syrup-11-and-rich-21-0d389f28-27cc-4272-a287-ee9d21f0d07f) |
 | Compare orange-liqueur swaps | [Triple sec substitutes and ratios](https://fixmeadrinkapp.com/blog/triple-sec-substitute-best-swaps-and-exact-ratios-0c8a6b90-8066-4397-ad5e-c1ae104ddbc2) |
 | Understand vermouth | [Vermouth guide](https://fixmeadrinkapp.com/blog/what-is-vermouth-a-simple-guide-to-the-aromatized-wine-400dc239-cacb-402a-9953-f5ae4ea515b7) |
-
-The [sitemap-backed resource index](./docs/garcon-resources.md) records every
-repository backlink and its intended use.
 
 ## Evidence and testing
 

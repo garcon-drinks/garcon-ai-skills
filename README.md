@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://fixmeadrinkapp.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/garcon-ai-skills-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/garcon-ai-skills-light.png">
-      <img src="./assets/garcon-ai-skills-light.png" alt="Garçon AI skills" width="100%">
-    </picture>
+    <img src="./assets/garcon-ai-skills.png" alt="Garçon AI skills, 25 curated cocktail skills available for AI agents" width="100%">
   </a>
 </p>
 

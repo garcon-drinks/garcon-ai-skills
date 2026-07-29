@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://github.com/garcon-drinks/garcon-ai-skills/actions/workflows/validate.yml"><img alt="Validation" src="https://github.com/garcon-drinks/garcon-ai-skills/actions/workflows/validate.yml/badge.svg"></a>
   <a href="./skills"><img alt="25 skills" src="https://img.shields.io/badge/skills-25-7257ff"></a>
-  <a href="https://skills.sh/garcon-drinks/garcon-ai-skills/home-bar-inventory-audit"><img alt="Install from skills.sh" src="https://skills.sh/b/garcon-drinks/garcon-ai-skills"></a>
+  <a href="https://skills.sh/garcon-drinks/garcon-ai-skills/home-bar-inventory-audit"><img alt="Install from skills.sh" src="https://img.shields.io/badge/Install_from-skills.sh-111827"></a>
   <a href="./docs/testing.md"><img alt="150 acceptance prompts" src="https://img.shields.io/badge/acceptance%20prompts-150-111827"></a>
   <a href="./LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-22c55e"></a>
 </p>
